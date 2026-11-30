@@ -8,7 +8,6 @@ _: {
     }:
     let
       defaultPackages = with pkgs; [
-        ed-odyssey-materials-helper
         heroic-unwrapped
         prismlauncher
       ];
