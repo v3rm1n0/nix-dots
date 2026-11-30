@@ -4,6 +4,8 @@ _: {
     {
       boot.kernelPackages = pkgs.linuxPackages_zen;
 
+      services.logind.settings.Login.HandleLidSwitch = "ignore";
+
       userOptions = {
         browser = "librewolf";
         colorScheme = "gruvbox-dark-hard";
