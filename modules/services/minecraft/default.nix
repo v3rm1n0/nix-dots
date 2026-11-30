@@ -63,6 +63,18 @@
                 white-list = false;
               };
               symlinks = mods;
+              files."config/terralith.json".value = {
+                config_version = 1;
+                modules = {
+                  custom_structures = true;
+                  fog_tweaks = true;
+                  intro_message = true;
+                  skylands = false;
+                  terrain_slabs = true;
+                  vanilla_stone_gen = false;
+                  recipe_changes = false;
+                };
+              };
             };
           };
 
