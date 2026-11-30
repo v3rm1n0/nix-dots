@@ -46,6 +46,7 @@ _: {
           ];
           xtool.enable = true;
         };
+        services.minecraft.client.enable = true;
         hardware = {
           gpu = {
             enable = true;

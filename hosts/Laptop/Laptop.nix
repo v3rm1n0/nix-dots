@@ -31,6 +31,7 @@ _: {
             pkgs.zed-editor
           ];
         };
+        services.minecraft.server.enable = true;
         hardware.gpu = {
           enable = true;
           brand = "intel";
