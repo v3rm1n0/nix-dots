@@ -46,6 +46,12 @@
       "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd"
     },
     {
+      "name": "lithostitched",
+      "version": "1.8.0-fabric-26.2",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/sGGUpIGT/lithostitched-1.8.0-fabric-26.2.jar",
+      "sha512": "a1736f1fa4b94ee7eae38ee13f0625f1128523f330e9972ca2f1be3186cf7b8cc4d8003d1d5f4fee7cb186a97723b3bce8e4e3587f92e5ca64fc8b0b9830e4e2"
+    },
+    {
       "name": "mixintrace-reborn",
       "version": "1.0-26.1",
       "url": "https://cdn.modrinth.com/data/Ok6FyXJ9/versions/j3SeQVjR/mixintrace-1.0-26.1-universal.jar",
@@ -74,6 +80,24 @@
       "version": "fabric-2.6.27+26.2",
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/ul3tRpKz/voicechat-fabric-2.6.27%2B26.2.jar",
       "sha512": "d3c0d7c57138457a16af6dff8e15cd664471647e7697f66a53b62b953b9c778af217170a3284b0b606d1ec4dbfb74936fd95b23469d90fd5afa4c1db82e5b6d7"
+    },
+    {
+      "name": "tectonic",
+      "version": "3.0.28-fabric-26.2",
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/tGbplDzo/tectonic-3.0.28-fabric-26.2.jar",
+      "sha512": "c653ee42fe48c1be9512fa7791e8495095ae01cb607555202714bbb95cb49da272128bb295e8f8c262b63739e7ca2de4bba9196e1738b06012b498d220b55acf"
+    },
+    {
+      "name": "terralith",
+      "version": "2.6.4",
+      "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/OxfI2n80/Terralith_26.2_v2.6.4.jar",
+      "sha512": "0830f4601674c4ea58d247a71bfdc820e4676900e173c7d6df4e58e348a09da43b279cea060df7b67e6f74c84e2a05b401b2df79836c37cffc8dc994844ab250"
+    },
+    {
+      "name": "voxy-server-side",
+      "version": "0.24.0",
+      "url": "https://cdn.modrinth.com/data/84zcagOb/versions/HBhl7980/voxy-server-side-fabric.jar",
+      "sha512": "72f79fd6103db9247d5dd35a229046d7b472ca85817b9f803c3a9ee8c5e2e455464b18687e496274a5d45924172570ae93ca609c9870f0a87993689d09c243f7"
     },
     {
       "name": "xaeros-minimap",
