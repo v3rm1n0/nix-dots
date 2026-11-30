@@ -66,6 +66,15 @@
             };
           };
 
+          # Block suspend from any source (logind, hypridle, the shell) while the server is up
+          systemd.services.minecraft-sleep-inhibit = {
+            description = "Prevent suspend while the Minecraft server is running";
+            bindsTo = [ "minecraft-server-fabulously-optimized.service" ];
+            after = [ "minecraft-server-fabulously-optimized.service" ];
+            wantedBy = [ "minecraft-server-fabulously-optimized.service" ];
+            serviceConfig.ExecStart = "${pkgs.systemd}/bin/systemd-inhibit --what=sleep:idle:handle-lid-switch --who=minecraft --why='Minecraft server running' --mode=block ${pkgs.coreutils}/bin/sleep infinity";
+          };
+
           # Only expose the server inside the tailnet
           networking.firewall.interfaces.${config.services.tailscale.interfaceName} = {
             allowedTCPPorts = [ port ];
