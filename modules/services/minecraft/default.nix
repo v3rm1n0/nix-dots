@@ -51,6 +51,8 @@
               enable = true;
               package = pkgs.fabricServers."fabric-${lib.replaceStrings [ "." ] [ "_" ] lock.minecraft}".override {
                 loaderVersion = lock.fabricLoader;
+                # The textile wrapper ignores the vanilla javaVersion and defaults to nixpkgs' jre_headless (21)
+                jre_headless = pkgs.jdk25_headless;
               };
               jvmOpts = "-Xms2G -Xmx4G";
               serverProperties = {
