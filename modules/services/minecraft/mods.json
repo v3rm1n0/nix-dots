@@ -28,6 +28,12 @@
       "sha512": "7fb475c4a7e7bdf8d0aca4b5798a58a354c51443d5b1fbde3e8cf34dfbf7191ef4238b5f07d08ec9490ec180b371624523326c3ad45d4ed2b2be541de9407e5d"
     },
     {
+      "name": "fair-play-for-xaeros-maps",
+      "version": "0.2.0",
+      "url": "https://cdn.modrinth.com/data/KG3gDWV3/versions/VH4kBHi1/xaero-fair-play-0.2.0.jar",
+      "sha512": "732fb271826c50aaffb1debd24735d8bd431da9fa9328f7580d4c831e989643b19b796d3ebd3444fcbd34818b68d87762e5a75ca57b7c3dcdb62c2f6ae84e954"
+    },
+    {
       "name": "ferrite-core",
       "version": "9.0.0-fabric",
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
@@ -104,12 +110,6 @@
       "version": "fabric-26.2-26.6.2",
       "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/kYWdcLLn/xaerominimap-fabric-26.2-26.6.2.jar",
       "sha512": "2833304ed48fa7e44d3cb7ad4e95b94aeda638332aff38e8476393b78eb676d898130edae2bd1a45984393ed426d2fa44ebe04f8959571c2c9cdc965d70e2489"
-    },
-    {
-      "name": "xaeros-world-map",
-      "version": "fabric-26.2-1.47.2",
-      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/W8qSt5Gs/xaeroworldmap-fabric-26.2-1.47.2.jar",
-      "sha512": "0ea2501a0cc1085a4540c5af49674ce420314f3e725acd1b8f458be71526ac331c04c3eb65c443cd3c1ef24a397856b33b8a567f8eecf4c80bbfbff03258eb70"
     },
     {
       "name": "yacl",
