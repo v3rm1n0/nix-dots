@@ -12,6 +12,7 @@ _: {
         enable = true;
         settings = {
           commit.gpgsign = true;
+          tag.gpgsign = true;
           gpg.format = "openpgp";
           push.autoSetupRemote = "true";
           user = {
