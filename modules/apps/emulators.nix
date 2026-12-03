@@ -17,7 +17,6 @@ _: {
 
         hjem.users.${username}.packages = with pkgs; [
           qemu
-          quickemu
           winboat
         ];
 
