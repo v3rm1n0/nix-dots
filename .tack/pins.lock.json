@@ -1,0 +1,176 @@
+{
+  "$declared": {
+    "bootvine": "git+https://codeberg.org/wvhulle/bootvine",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "helium": "github:AlvaroParker/helium-nix",
+    "hjem": "github:feel-co/hjem",
+    "hjem-rum": "github:snugnug/hjem-rum",
+    "hyprland": "github:hyprwm/Hyprland",
+    "import-tree": "github:vic/import-tree?rev=eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "nix-minecraft": "github:Infinidoge/nix-minecraft",
+    "nixcord": "github:FlameFlag/nixcord?rev=e1d94ed4466138631f6b8b9615d57184b32d110f",
+    "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
+    "noctalia": "github:noctalia-dev/noctalia-shell?rev=9821cc37407a6e74579c0dd99533aa8d6d11740e",
+    "pergament": "github:v3rm1n0/pergament?rev=9e9203fcd16a2202662cc16f30e3ca07527366e7",
+    "spicetify-nix": "github:Gerg-L/spicetify-nix",
+    "stylix": "github:nix-community/stylix",
+    "wazuh-agent-nixos": "git+https://github.com/nealfennimore/wazuh-agent-nixos",
+    "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules?rev=58ec472d2543308372934a74323efc0b5546922b",
+    "wrappers": "github:Lassulus/wrappers"
+  },
+  "bootvine": {
+    "type": "git",
+    "url": "https://codeberg.org/wvhulle/bootvine",
+    "ref": "HEAD",
+    "rev": "1859abddbea460686ce12e84581a3ef2116190fe",
+    "narHash": "sha256-pG3ZNAY7Ykp6zJqF9mZpTuLOSLmOqwjK5u0nFeFs4H8=",
+    "lastModified": 1796242872,
+    "tag": "v0.2.0",
+    "version": "0.2.0"
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493,
+    "public": true
+  },
+  "helium": {
+    "type": "github",
+    "owner": "AlvaroParker",
+    "repo": "helium-nix",
+    "rev": "594612ec7fca31c49ea8aacb9d77b166bbf3fb0f",
+    "narHash": "sha256-l2GfuCRk7sZ5Dh0u7iDYQno/KnaNay6WjbwP5Ps638A=",
+    "lastModified": 1795700783,
+    "public": true
+  },
+  "hjem": {
+    "type": "github",
+    "owner": "feel-co",
+    "repo": "hjem",
+    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
+    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
+    "lastModified": 1796127263,
+    "public": true
+  },
+  "hjem-rum": {
+    "type": "github",
+    "owner": "snugnug",
+    "repo": "hjem-rum",
+    "rev": "6f21464228a7d1a7349424b6878f5cb85cc6d3c8",
+    "narHash": "sha256-PHaKSEcssMntyKZ5gKUyxAOm88nnohORnZuMdxBOiaA=",
+    "lastModified": 1796063107,
+    "public": true
+  },
+  "hyprland": {
+    "type": "github",
+    "owner": "hyprwm",
+    "repo": "Hyprland",
+    "rev": "11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947",
+    "narHash": "sha256-kzhNQmKtX7lH69fQTNYZckZgV35ZK3rs25/2W7FGlbQ=",
+    "lastModified": 1794222346,
+    "public": true,
+    "tag": "v0.57.2",
+    "version": "0.57.2"
+  },
+  "import-tree": {
+    "type": "github",
+    "owner": "vic",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "lastModified": 1788467110,
+    "public": true
+  },
+  "nix-minecraft": {
+    "type": "github",
+    "owner": "Infinidoge",
+    "repo": "nix-minecraft",
+    "rev": "7da5a6ace557751309ea95fae3ac9ed218111036",
+    "narHash": "sha256-GbIsjuSpcFkjBCbw2woJU7nydUffOgS9CTfhPWmQqas=",
+    "lastModified": 1796245949,
+    "public": true
+  },
+  "nixcord": {
+    "type": "github",
+    "owner": "FlameFlag",
+    "repo": "nixcord",
+    "rev": "e1d94ed4466138631f6b8b9615d57184b32d110f",
+    "narHash": "sha256-sk9MIB3cgpVih+Pj6K2ipWOLRliZpcFeZ2nq/p8mYNM=",
+    "lastModified": 1795982266,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880,
+    "public": true
+  },
+  "noctalia": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia-shell",
+    "rev": "9821cc37407a6e74579c0dd99533aa8d6d11740e",
+    "narHash": "sha256-Bb+EZ9HMzHTEmd7mb4LV4eZN0W0M9P5VBEleWpB6iws=",
+    "lastModified": 1796001216,
+    "public": true
+  },
+  "pergament": {
+    "type": "github",
+    "owner": "v3rm1n0",
+    "repo": "pergament",
+    "rev": "9e9203fcd16a2202662cc16f30e3ca07527366e7",
+    "narHash": "sha256-Rms3PCl/njiHetTPSpbpnebFN8OKAFMduiiNImJcIdk=",
+    "lastModified": 1795591518,
+    "public": true
+  },
+  "spicetify-nix": {
+    "type": "github",
+    "owner": "Gerg-L",
+    "repo": "spicetify-nix",
+    "rev": "c0113b3f4453fa7fce07ca27f881dce2669de2db",
+    "narHash": "sha256-jvgVTooJlBasvZwsf8sRKxs9/OYAa8tpRJgW92SffKI=",
+    "lastModified": 1796120470,
+    "public": true
+  },
+  "stylix": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "stylix",
+    "rev": "3482216365d1a373c31b5d500a8671ff78f66a10",
+    "narHash": "sha256-Mv2wmGmur+kkEF3WdSfqrwrraAbRTnYjMPKVoWHpLd8=",
+    "lastModified": 1795894783,
+    "public": true
+  },
+  "wazuh-agent-nixos": {
+    "type": "git",
+    "url": "https://github.com/nealfennimore/wazuh-agent-nixos",
+    "ref": "HEAD",
+    "rev": "969c4a05d5c7e5a266e066b46c4cff11a0736b8a",
+    "narHash": "sha256-bu8CZINGNuNI/wk06GzG3zWm0ZSpiqvdTTyRjIRVNeo=",
+    "lastModified": 1796075601
+  },
+  "wrapper-modules": {
+    "type": "github",
+    "owner": "BirdeeHub",
+    "repo": "nix-wrapper-modules",
+    "rev": "58ec472d2543308372934a74323efc0b5546922b",
+    "narHash": "sha256-99m27qaukQ/o9YZfuINO74MfK3lFk3+HesgvYATZeZI=",
+    "lastModified": 1795944429,
+    "public": true
+  },
+  "wrappers": {
+    "type": "github",
+    "owner": "Lassulus",
+    "repo": "wrappers",
+    "rev": "782a08d07fe3d943fb1d3d63dd50470858360db8",
+    "narHash": "sha256-ZilBSulD6ZpmvmzIBU8OSxb+xwye3bern9wMRZXdxZE=",
+    "lastModified": 1795179450,
+    "public": true
+  }
+}
