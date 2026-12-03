@@ -18,7 +18,7 @@ Thank you for your interest in contributing! While this is primarily a personal 
 - NixOS system (or Nix package manager on another Linux distro)
 - Git
 - Basic understanding of Nix language
-- Flakes enabled in your Nix configuration
+- `tack` and `nh` (this is a flakeless dendritic config: pins live in `.tack/`, no flakes required)
 
 ### Setting Up Development Environment
 
@@ -205,19 +205,19 @@ refactor(modules): consolidate browser configurations
 
 ### Local Testing
 
-1. **Check flake syntax:**
+1. **Check that the configuration evaluates:**
    ```bash
-   nix flake check
+   nh os build -f ./default.nix Desktop
    ```
 
 2. **Build without switching:**
    ```bash
-   sudo nixos-rebuild build --flake .#Desktop
+   nh os build -f ./default.nix Desktop
    ```
 
 3. **Test configuration (temporary):**
    ```bash
-   sudo nixos-rebuild test --flake .#Desktop
+   nh os test -f ./default.nix Desktop
    ```
    This activates the configuration but doesn't add it to bootloader.
 
@@ -232,14 +232,14 @@ refactor(modules): consolidate browser configurations
 
 5. **Switch and test thoroughly:**
    ```bash
-   sudo nixos-rebuild switch --flake .#Desktop
+   nh os switch -f ./default.nix Desktop
    ```
 
 ### Testing Checklist
 
 Before submitting:
 
-- [ ] Code builds successfully (`nix flake check`)
+- [ ] Code builds successfully (`nh os build -f ./default.nix Desktop`)
 - [ ] Configuration applies without errors
 - [ ] Feature works as intended
 - [ ] No regressions in existing functionality
@@ -295,7 +295,7 @@ sudo /nix/var/nix/profiles/system-N-link/bin/switch-to-configuration boot
    Visual changes should include screenshots
 
    ## Checklist
-   - [ ] Code builds (`nix flake check`)
+   - [ ] Code builds (`nh os build -f ./default.nix Desktop`)
    - [ ] Tested on NixOS
    - [ ] Documentation updated
    - [ ] No secrets committed
