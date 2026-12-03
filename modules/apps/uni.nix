@@ -13,7 +13,7 @@ _: {
 
       config = lib.mkIf config.mods.apps.uni.enable {
         environment.systemPackages = with pkgs; [
-          texliveFull
+          texliveMinimal
         ];
       };
     };
