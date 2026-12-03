@@ -6,7 +6,6 @@ _: {
         acpi
         bat
         bat-extras.batman
-        clang
         deadnix
         eza
         gh
