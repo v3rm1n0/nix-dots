@@ -16,6 +16,8 @@ _: {
       config = lib.mkIf config.mods.apps.comms.enable {
         hjem.users.${username} = {
           packages = with pkgs; [
+            gajim
+            profanity
             sable
             signal-desktop
             simplex-chat-desktop
