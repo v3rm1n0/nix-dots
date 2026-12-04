@@ -22,9 +22,8 @@
           packages = with pkgs; [
             cider-2
             freetube
-            gramps
             librepods
-            jellyfin-mpv-shim
+            # jellyfin-mpv-shim
             vlc
           ];
           rum.programs.mpv = {
