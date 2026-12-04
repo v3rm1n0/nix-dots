@@ -6,16 +6,16 @@
     "hjem": "github:feel-co/hjem",
     "hjem-rum": "github:snugnug/hjem-rum",
     "hyprland": "github:hyprwm/Hyprland",
-    "import-tree": "github:vic/import-tree?rev=eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "import-tree": "github:vic/import-tree",
     "nix-minecraft": "github:Infinidoge/nix-minecraft",
-    "nixcord": "github:FlameFlag/nixcord?rev=e1d94ed4466138631f6b8b9615d57184b32d110f",
+    "nixcord": "github:FlameFlag/nixcord",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
-    "noctalia": "github:noctalia-dev/noctalia-shell?rev=9821cc37407a6e74579c0dd99533aa8d6d11740e",
-    "pergament": "github:v3rm1n0/pergament?rev=9e9203fcd16a2202662cc16f30e3ca07527366e7",
+    "noctalia": "github:noctalia-dev/noctalia-shell",
+    "pergament": "github:v3rm1n0/pergament",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
     "stylix": "github:nix-community/stylix",
     "wazuh-agent-nixos": "git+https://github.com/nealfennimore/wazuh-agent-nixos",
-    "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules?rev=58ec472d2543308372934a74323efc0b5546922b",
+    "wrapper-modules": "github:BirdeeHub/nix-wrapper-modules",
     "wrappers": "github:Lassulus/wrappers"
   },
   "bootvine": {
@@ -97,9 +97,9 @@
     "type": "github",
     "owner": "FlameFlag",
     "repo": "nixcord",
-    "rev": "e1d94ed4466138631f6b8b9615d57184b32d110f",
-    "narHash": "sha256-sk9MIB3cgpVih+Pj6K2ipWOLRliZpcFeZ2nq/p8mYNM=",
-    "lastModified": 1795982266,
+    "rev": "a85fabc0eaeae46aa36e10ef8966fed75a966244",
+    "narHash": "sha256-SAA5WEWdVdTFFNEjCNBgDYsEd9K1Tub4QfVPJ9ymKO0=",
+    "lastModified": 1796225740,
     "public": true
   },
   "nixpkgs": {
@@ -115,18 +115,18 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia-shell",
-    "rev": "9821cc37407a6e74579c0dd99533aa8d6d11740e",
-    "narHash": "sha256-Bb+EZ9HMzHTEmd7mb4LV4eZN0W0M9P5VBEleWpB6iws=",
-    "lastModified": 1796001216,
+    "rev": "3ac0dd640471bd564a74237705241140cbabf91b",
+    "narHash": "sha256-lDGI2zWO4EbuNiglaYCLT0PTBmM4vL1gM14/hoRrmK4=",
+    "lastModified": 1796268525,
     "public": true
   },
   "pergament": {
     "type": "github",
     "owner": "v3rm1n0",
     "repo": "pergament",
-    "rev": "9e9203fcd16a2202662cc16f30e3ca07527366e7",
-    "narHash": "sha256-Rms3PCl/njiHetTPSpbpnebFN8OKAFMduiiNImJcIdk=",
-    "lastModified": 1795591518,
+    "rev": "1bd9993db834b4b8bec14b04732eacbee3d580ba",
+    "narHash": "sha256-mWH6zkHdOnyU6wQ6ODEK0I1Uz46EZ4IuGJqzVkZGc2M=",
+    "lastModified": 1796064668,
     "public": true
   },
   "spicetify-nix": {
@@ -159,9 +159,9 @@
     "type": "github",
     "owner": "BirdeeHub",
     "repo": "nix-wrapper-modules",
-    "rev": "58ec472d2543308372934a74323efc0b5546922b",
-    "narHash": "sha256-99m27qaukQ/o9YZfuINO74MfK3lFk3+HesgvYATZeZI=",
-    "lastModified": 1795944429,
+    "rev": "435c4e34a9408a7d07dc9704f92ebea82b17862f",
+    "narHash": "sha256-pXv3E8ei4Hsd1l3NottmyyRiLNwCrBXjzN39jmhu2Ms=",
+    "lastModified": 1796137493,
     "public": true
   },
   "wrappers": {
