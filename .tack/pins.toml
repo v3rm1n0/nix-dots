@@ -61,3 +61,6 @@ url = "github:BirdeeHub/nix-wrapper-modules"
 [inputs.wrappers]
 url = "github:Lassulus/wrappers"
 
+[inputs.prismlauncher]
+url = "github:prismlauncher/PrismLauncher"
+

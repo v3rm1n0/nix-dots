@@ -12,6 +12,7 @@
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noctalia": "github:noctalia-dev/noctalia-shell",
     "pergament": "github:v3rm1n0/pergament",
+    "prismlauncher": "github:prismlauncher/PrismLauncher",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
     "stylix": "github:nix-community/stylix",
     "wazuh-agent-nixos": "git+https://github.com/nealfennimore/wazuh-agent-nixos",
@@ -41,18 +42,18 @@
     "type": "github",
     "owner": "AlvaroParker",
     "repo": "helium-nix",
-    "rev": "594612ec7fca31c49ea8aacb9d77b166bbf3fb0f",
-    "narHash": "sha256-l2GfuCRk7sZ5Dh0u7iDYQno/KnaNay6WjbwP5Ps638A=",
-    "lastModified": 1795700783,
+    "rev": "7d4d2483b22cbe150514f392d90eff72b89fca8a",
+    "narHash": "sha256-hAcX3ZKkE1aFvV/MrssKY6r+FrcFYZJdTe8cZSyb7Dc=",
+    "lastModified": 1796475760,
     "public": true
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
-    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
-    "lastModified": 1796127263,
+    "rev": "1b32026163d76a9a4c7825aaf0f1a350babb21d3",
+    "narHash": "sha256-Mg1C5oy6BBuDm9rPtVSLp0MtwaAvqhRV6kK5SMXQ1MU=",
+    "lastModified": 1796609731,
     "public": true
   },
   "hjem-rum": {
@@ -88,18 +89,18 @@
     "type": "github",
     "owner": "Infinidoge",
     "repo": "nix-minecraft",
-    "rev": "7da5a6ace557751309ea95fae3ac9ed218111036",
-    "narHash": "sha256-GbIsjuSpcFkjBCbw2woJU7nydUffOgS9CTfhPWmQqas=",
-    "lastModified": 1796245949,
+    "rev": "54f9705c127debdf3c1ddb8d741624ff49808a44",
+    "narHash": "sha256-g97PJIfNKuUwJUu1wNjh5WIZA3ZMrFC0cCyEwRpEaVk=",
+    "lastModified": 1796629120,
     "public": true
   },
   "nixcord": {
     "type": "github",
     "owner": "FlameFlag",
     "repo": "nixcord",
-    "rev": "a85fabc0eaeae46aa36e10ef8966fed75a966244",
-    "narHash": "sha256-SAA5WEWdVdTFFNEjCNBgDYsEd9K1Tub4QfVPJ9ymKO0=",
-    "lastModified": 1796225740,
+    "rev": "31c6f39a85c9e874f80bc17ac2fc686c9b417376",
+    "narHash": "sha256-UTZQD7AC/Lc4Hgm0n2zR4TTXwgirQWRvmWE4eA6ODz8=",
+    "lastModified": 1796636660,
     "public": true
   },
   "nixpkgs": {
@@ -115,9 +116,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia-shell",
-    "rev": "3ac0dd640471bd564a74237705241140cbabf91b",
-    "narHash": "sha256-lDGI2zWO4EbuNiglaYCLT0PTBmM4vL1gM14/hoRrmK4=",
-    "lastModified": 1796268525,
+    "rev": "6025fe656ae5252df03e668aa072f4f1b9a13b5c",
+    "narHash": "sha256-bnb2z6BLFjnlg7gnnVTHKgpLlskL84uEVk//5+IFAVk=",
+    "lastModified": 1796582216,
     "public": true
   },
   "pergament": {
@@ -129,22 +130,31 @@
     "lastModified": 1796064668,
     "public": true
   },
+  "prismlauncher": {
+    "type": "github",
+    "owner": "prismlauncher",
+    "repo": "PrismLauncher",
+    "rev": "bd563744e751fc5e6cef7a4062013b7af523d989",
+    "narHash": "sha256-O5IfOgQyqGCDzx4BnA6WWw7uHPKx1ZIjTGwiVrUEnxU=",
+    "lastModified": 1796632891,
+    "public": true
+  },
   "spicetify-nix": {
     "type": "github",
     "owner": "Gerg-L",
     "repo": "spicetify-nix",
-    "rev": "c0113b3f4453fa7fce07ca27f881dce2669de2db",
-    "narHash": "sha256-jvgVTooJlBasvZwsf8sRKxs9/OYAa8tpRJgW92SffKI=",
-    "lastModified": 1796120470,
+    "rev": "a14e0837b28bfcb8ba2fffde0f8d74a114a54cc9",
+    "narHash": "sha256-0k9qDhBBmtW00gO8/4ad3su0YPDkk+fj4J8Dkh0DV+M=",
+    "lastModified": 1796562189,
     "public": true
   },
   "stylix": {
     "type": "github",
     "owner": "nix-community",
     "repo": "stylix",
-    "rev": "3482216365d1a373c31b5d500a8671ff78f66a10",
-    "narHash": "sha256-Mv2wmGmur+kkEF3WdSfqrwrraAbRTnYjMPKVoWHpLd8=",
-    "lastModified": 1795894783,
+    "rev": "2cb86ec704362b44bac4e3659af05f0b7c875217",
+    "narHash": "sha256-EL5vU9eD5SHjqjgd7XnTiAUGw2YQWBXVftq3Q709tFw=",
+    "lastModified": 1796333424,
     "public": true
   },
   "wazuh-agent-nixos": {
@@ -159,9 +169,9 @@
     "type": "github",
     "owner": "BirdeeHub",
     "repo": "nix-wrapper-modules",
-    "rev": "435c4e34a9408a7d07dc9704f92ebea82b17862f",
-    "narHash": "sha256-pXv3E8ei4Hsd1l3NottmyyRiLNwCrBXjzN39jmhu2Ms=",
-    "lastModified": 1796137493,
+    "rev": "acb68df0aab906f1200454e76e7ee0d2447d071a",
+    "narHash": "sha256-rRhyS2CChFzN92stuexJ88aUs2oYT/7KVMqiwCQHZqM=",
+    "lastModified": 1796515603,
     "public": true
   },
   "wrappers": {

@@ -1,4 +1,4 @@
-_: {
+{ inputs, ... }: {
   flake.modules.nixos.default =
     {
       config,
@@ -9,7 +9,7 @@ _: {
     let
       defaultPackages = with pkgs; [
         heroic-unwrapped
-        prismlauncher
+        inputs.prismlauncher.packages.${system}.prismlauncher
       ];
 
     in
