@@ -12,11 +12,12 @@ _: {
       };
 
       config = lib.mkIf config.mods.security.encryption.passwords.enable {
+        programs.browserpass.enable = true;
+
         environment = {
           systemPackages = with pkgs; [
             bitwarden-cli
             bitwarden-desktop
-            browserpass
             pass
           ];
         };
