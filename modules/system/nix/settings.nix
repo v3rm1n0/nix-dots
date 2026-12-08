@@ -5,6 +5,8 @@ _: {
         "nix-command"
         "flakes"
       ];
+      fallback = true;
+      connect-timeout = 5;
       trusted-users = [
         "root"
         "v3rm1n"
