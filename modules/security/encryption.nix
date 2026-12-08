@@ -16,6 +16,8 @@ _: {
           systemPackages = with pkgs; [
             bitwarden-cli
             bitwarden-desktop
+            browserpass
+            pass
           ];
         };
       };
