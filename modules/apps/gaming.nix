@@ -9,7 +9,7 @@
     let
       defaultPackages = with pkgs; [
         heroic-unwrapped
-        inputs.prismlauncher.packages.${system}.prismlauncher
+        inputs.prismlauncher.packages.${stdenv.hostPlatform.system}.prismlauncher
       ];
 
     in
