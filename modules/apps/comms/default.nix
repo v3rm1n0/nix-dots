@@ -1,4 +1,4 @@
-_: {
+{ inputs, ... }: {
   flake.modules.nixos.default =
     {
       config,
@@ -18,7 +18,7 @@ _: {
           packages = with pkgs; [
             gajim
             profanity
-            sable
+            inputs.sable-next.packages.${pkgs.stdenv.hostPlatform.system}.sable-desktop
             signal-desktop
             simplex-chat-desktop
             teamspeak6-client
