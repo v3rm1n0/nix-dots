@@ -15,6 +15,6 @@ in
     Laptop = mkHost "Laptop";
     # Template is a scaffold to copy, not a buildable host: it has no hardware
     # configuration and leaves required userOptions unset, so instantiating it
-    # here would make the build fail. Register it once it's fleshed out.
+    # here would make `nix flake check` fail. Register it once it's fleshed out.
   };
 }

@@ -1,1 +1,0 @@
-(import ./inputs.nix).nixosConfigurations
