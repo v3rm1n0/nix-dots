@@ -18,7 +18,13 @@ _: {
           systemPackages = with pkgs; [
             bitwarden-cli
             bitwarden-desktop
-            pass
+            (pass.withExtensions (exts: with exts; [
+              pass-otp
+              pass-import
+              pass-update
+              pass-audit
+              pass-genphrase
+            ]))
           ];
         };
       };
